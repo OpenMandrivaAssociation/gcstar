@@ -7,10 +7,10 @@
 Summary:	A collection manager 
 Name:		gcstar
 Version:	1.7.0
-Release:	4
+Release:	5
 License:	GPLv2+
 Group:		Databases
-URL:		https://gna.org/projects/gcstar/
+URL:		https://gitlab.com/GCstar/GCstar
 Source0:	http://download.gna.org/gcstar/%{name}-%{version}.tar.gz
 Requires:	perl-Gtk2
 BuildRequires:	desktop-file-utils
